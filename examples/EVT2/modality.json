@@ -1,0 +1,40 @@
+{
+  "state": {
+    "body": {
+      "start": 0,
+      "end": 29
+    },
+    "root": {
+      "start": 29,
+      "end": 35
+    },
+    "hand": {
+      "start": 35,
+      "end": 47
+    }
+  },
+  "action": {
+    "body": {
+      "start": 0,
+      "end": 29
+    },
+    "root": {
+      "start": 29,
+      "end": 35
+    },
+    "hand": {
+      "start": 35,
+      "end": 47
+    }
+  },
+  "video": {
+    "ego_view": {
+      "original_key": "observation.images.ego_view"
+    }
+  },
+  "annotation": {
+    "human.task_description": {
+      "original_key": "annotation.human.task_description"
+    }
+  }
+}
